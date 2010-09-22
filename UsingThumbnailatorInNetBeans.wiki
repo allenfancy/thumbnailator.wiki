@@ -1,4 +1,5 @@
 #summary How to use Thumbnailator in NetBeans.
+#labels Phase-Deploy
 
 = How to use Thumbnailator in !NetBeans =
 
