@@ -18,6 +18,6 @@ In order to use Thumbnailator in a Java Project in !NetBeans, one must include t
   # Select _Properties_
   # Under _Categories_, select _Libraries_
   # Select the _Compile_ tab
-  # Click _Add JAR/Folder_
+  # Click the _Add JAR/Folder_ button
   # Choose the `Thumbnailator-<version_number>.jar`
   # Done!
