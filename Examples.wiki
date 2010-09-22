@@ -1,0 +1,31 @@
+#summary Example usage of Thumbnailator
+
+= Examples =
+
+== Creating fixed-size thumbnails == 
+
+Creating fixed-size thumbnails can be performed by the [http://thumbnailator.googlecode.com/hg/distribution/0.2.0/javadoc/net/coobird/thumbnailator/makers/FixedSizeThumbnailMaker.html FixedSizeThumbnailMaker] class.
+
+{{{
+BufferedImage originalImage = ImageIO.read(new File("original.png"));
+
+BufferedImage thumbnail = new FixedSizeThumbnailMaker(200, 200)
+        .resizer(Resizers.BILINEAR)
+        .make(originalImage);
+}}}
+
+The above code takes an image in `originalImage` and creates a 200 pixel by 200 pixel thumbnail using bilinear interpolation, and stores the result in `thumbnail`.
+
+
+== Scaling an image by a given factor ==
+
+Scaling images to produce thumbnails can be performed by the [http://thumbnailator.googlecode.com/hg/distribution/0.2.0/javadoc/net/coobird/thumbnailator/makers/ScaledThumbnailMaker.html ScaledThumbnailMaker] class.
+
+{{{
+BufferedImage originalImage = ImageIO.read(new File("original.png"));
+		
+BufferedImage thumbnail = new ScaledThumbnailMaker(0.25f)
+        .make(originalImage);
+}}}
+
+The above code takes the image in `originalImage` and creates a thumbnail that is 25% of the original image, and uses the default scaling technique in order to make the thumbnail which is stored in `thumbnail`.
