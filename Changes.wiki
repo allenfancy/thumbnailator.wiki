@@ -1,6 +1,16 @@
 #summary Changes between releases
 #labels Featured
 
-== Thumbnailator 0.2.0 ==
+
+== Thumbnailator 0.2.1 (September 23, 2010) ==
+
+  * Changed the resizing routine to improve image quality.
+  * Fixed issue with trying to set compression parameters for codecs which don't support compression.
+  * Added checks for allowed values for method arguments in many locations.
+  * Changed the signature of `Thumbnails.createThumbnailCollection` method.
+  * Fixed issue with color distortion in JPEG images by adding a workaround when writing to JPEGs.
+
+
+== Thumbnailator 0.2.0 (September 21, 2010) ==
 
   * Initial release.
