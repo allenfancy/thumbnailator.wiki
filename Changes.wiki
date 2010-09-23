@@ -1,0 +1,6 @@
+#summary Changes between releases
+#labels Featured
+
+== Thumbnailator 0.2.0 ==
+
+  * Initial release.
