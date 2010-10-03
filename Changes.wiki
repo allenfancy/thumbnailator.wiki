@@ -1,6 +1,11 @@
 #summary Changes between releases
 #labels Featured
 
+== Thumbnailator 0.2.2 (October 3, 2010) ==
+
+  * Added new builder interface to `Thumbnails` class.
+  * Many changes to support the new builder interface.
+  * Added documentation and fixed bugs.
 
 == Thumbnailator 0.2.1 (September 23, 2010) ==
 
