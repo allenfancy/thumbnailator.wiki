@@ -1,4 +1,5 @@
 #summary Example usage of Thumbnailator
+#labels Featured
 
 = Examples =
 
