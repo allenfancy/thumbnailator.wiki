@@ -1,21 +1,32 @@
 #summary Changes between releases
 #labels Featured
 
+== Thumbnailator 0.2.3 (October 9, 2010) ==
+
+ * The `Thumbnails` class is now the entry-point into the fluent interface of _Thumbnailator_.
+  * The non-fluent interface methods have been moved from the `Thumbnails` class to the `Thumbnailator` class.
+  * The non-fluent methods such as `createThumbnails` remain in the `Thumbnails` class, however, they have been deprecated and will be removed in the next major revision of _Thumbnailator_.
+ * The `Thumbnails.Rename` has been promoted to a top-level class.
+  * The class remains available in the `Thumbnails` class, however, it has been deprecated and will be removed in the next major revision of _Thumbnailator_.
+ * Added the `Thumbnails.resizer` to specify the `Resizer` to use when creating thumbnails.
+
+
 == Thumbnailator 0.2.2 (October 3, 2010) ==
 
-  * Added new builder interface to `Thumbnails` class.
-  * Many changes to support the new builder interface.
-  * Added documentation and fixed bugs.
+ * Added new builder interface to `Thumbnails` class.
+ * Many changes to support the new builder interface.
+ * Added documentation and fixed bugs.
+
 
 == Thumbnailator 0.2.1 (September 23, 2010) ==
 
-  * Changed the resizing routine to improve image quality.
-  * Fixed issue with trying to set compression parameters for codecs which don't support compression.
-  * Added checks for allowed values for method arguments in many locations.
-  * Changed the signature of `Thumbnails.createThumbnailCollection` method.
-  * Fixed issue with color distortion in JPEG images by adding a workaround when writing to JPEGs.
+ * Changed the resizing routine to improve image quality.
+ * Fixed issue with trying to set compression parameters for codecs which don't support compression.
+ * Added checks for allowed values for method arguments in many locations.
+ * Changed the signature of `Thumbnails.createThumbnailCollection` method.
+ * Fixed issue with color distortion in JPEG images by adding a workaround when writing to JPEGs.
 
 
 == Thumbnailator 0.2.0 (September 21, 2010) ==
 
-  * Initial release.
+ * Initial release.
