@@ -1,6 +1,13 @@
 #summary Changes between releases
 #labels Featured
 
+== Thumbnailator 0.2.4 (October 10, 2010) ==
+
+ * Fixed issues with the `ProgressiveBilinearResizer` class.
+  * Fixed an issue which lead to quality degradations for thumbnails when the original image was less than twice the size of the thumbnail.
+  * Fixed an issue with thumbnails of transparent images containing magnified images of the thumbnail in the background.
+
+
 == Thumbnailator 0.2.3 (October 9, 2010) ==
 
  * The `Thumbnails` class is now the entry-point into the fluent interface of _Thumbnailator_.
