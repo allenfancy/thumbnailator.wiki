@@ -7,7 +7,7 @@
   * Option to embed a watermark (such as a logo) in the thumbnails.
   * Resize existing images to desired dimensions.
   * Transparency of the watermark is adjustable from transparent (0%) to opaque (100%).
-  * Multiple quality modes for thumbnail generation.
+  * Multiple scaling modes for thumbnail generation.
   * Supports rotation of thumbnail.
   * Preserves the aspect ratio of resulting thumbnail, if desired.
   * A fluent interface to simplify the process of making thumbnails programmatically.
