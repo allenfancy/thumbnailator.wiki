@@ -9,9 +9,6 @@
   || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-75.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-50.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-32.png || Graphics.drawImage ||
   
   * Option to embed a watermark (such as a logo) in the thumbnails.
-  
-  || http://wiki.thumbnailator.googlecode.com/hg/img/features/image-with-watermark.jpg ||
-  
   * Transparency of the watermark is adjustable from transparent (0%) to opaque (100%).
   
   || http://wiki.thumbnailator.googlecode.com/hg/img/features/image-with-watermark-0.2f.jpg || http://wiki.thumbnailator.googlecode.com/hg/img/features/image-with-watermark-0.5f.jpg || http://wiki.thumbnailator.googlecode.com/hg/img/features/image-with-watermark-0.8f.jpg || http://wiki.thumbnailator.googlecode.com/hg/img/features/image-with-watermark-1.0f.jpg ||
