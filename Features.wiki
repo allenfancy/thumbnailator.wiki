@@ -5,8 +5,8 @@
 
   * Create high-quality thumbnails from existing images.
   
-  || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-thumbnailator-100.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-thumbnailator-75.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-thumbnailator-50.png || Thumbnailator ||
-  || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-100.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-75.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-50.png || Manual resizing ||
+  || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-thumbnailator-75.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-thumbnailator-50.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-thumbnailator-32.png || Thumbnailator ||
+  || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-75.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-50.png || http://wiki.thumbnailator.googlecode.com/hg/img/features/coobird-manual-32.png || Manual resizing ||
   
   * Option to embed a watermark (such as a logo) in the thumbnails.
   
