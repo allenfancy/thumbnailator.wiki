@@ -2,6 +2,8 @@
 
 = Comparisons =
 
+The following are comparison of images created using conventional image resizing techniques, such as using the [http://download.oracle.com/javase/6/docs/api/java/awt/Graphics.html#drawImage(java.awt.Image,%20int,%20int,%20int,%20int,%20java.awt.image.ImageObserver) Graphics.drawImage] method and [http://download.oracle.com/javase/6/docs/api/java/awt/Image.html#getScaledInstance(int,%20int,%20int) Image.getScaledInstance] method, along with resizing using _Thumbnailator_.
+
 == Image Quality and Rendering Speed ==
 
 <table>
@@ -49,10 +51,16 @@
 </tr>
 </table>
 
-Times listed is the amount of time that each technique took to resize the image. The time is an average over three runs (using `System.currentTimeMillis`), measured on a Core 2 Duo system running Java 6 Update 21 on Windows XP.
+  * The thumbnail of the photograph in the first row was created from a 1920 pixel by 1440 pixel JPEG image.
+
+  * The thumbnail of the image of the gradient in the second row was created from a 3000 pixel by 3000 pixel PNG image.
+
+  * Times listed is the amount of time that each technique took to resize the image. The time is an average over three runs (using `System.currentTimeMillis`), measured on a Core 2 Duo system running Java 6 Update 21 on Windows XP.
 
 
 == Code ==
+
+The following are the relevant sections of code used to generate the above images.
 
 === Graphics.drawImage ===
 {{{
