@@ -17,5 +17,5 @@ In order to use Thumbnailator in a Java Project in Eclipse, one must include the
 
   # _Right click_ on the Java project icon
   # Select _Build Path_ > _Add External Archives..._
-  # Choose the `Thumbnailator-<version_number>.jar`
+  # Find and choose `Thumbnailator-<version_number>.jar`
   # Done!
