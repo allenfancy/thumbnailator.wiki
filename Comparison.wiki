@@ -1,0 +1,111 @@
+#summary Comparison of using Thumbnailator and conventional image resizing techniques.
+
+= Comparisons =
+
+== Image Quality and Rendering Speed ==
+
+<table>
+<tr align="center" valign="top">
+<td>*Graphics.drawImage*</td>
+<td>*Graphics.drawImage*<br />using bilinear interpolation</td>
+<td>*Graphics.drawImage*<br />using bicubic interpolation</td>
+<td>*Image.getScaledInstance*<br />using `Image.SCALE_DEFAULT`</td>
+<td>*Image.getScaledInstance*<br />using `Image.SCALE_SMOOTH`</td>
+<td>*Thumbnailator*</td>
+</tr>
+
+<tr align="center">
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImage.jpg</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBilinear.jpg</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBicubic.jpg</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceDefault.jpg</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceSmooth.jpg</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-thumbnailator.jpg</td>
+</tr>
+<tr align="center">
+<td>0 ms</td>
+<td>0 ms</td>
+<td>15 ms</td>
+<td>192 ms</td>
+<td>370 ms</td>
+<td>84 ms</td>
+</tr>
+
+<tr align="center">
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImage.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBilinear.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBicubic.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceDefault.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceSmooth.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-thumbnailator.png</td>
+</tr>
+<tr align="center">
+<td>0 ms</td>
+<td>5 ms</td>
+<td>5 ms</td>
+<td>677 ms</td>
+<td>1161 ms</td>
+<td>235 ms</td>
+</tr>
+</table>
+
+Times listed is the amount of time that each technique took to resize the image. The time is an average over three runs (using `System.currentTimeMillis`), measured on a Core 2 Duo system running Java 6 Update 21 on Windows XP.
+
+
+== Code ==
+
+=== Graphics.drawImage ===
+{{{
+BufferedImage thumbnail = new BufferedImage(WIDTH, HEIGHT, BufferedImage.TYPE_INT_RGB);
+		
+Graphics2D g = thumbnail.createGraphics();
+g.drawImage(originalImage, 0, 0, WIDTH, HEIGHT, null);
+g.dispose();
+}}}
+
+=== Graphics.drawImage using bilinear interpolation ===
+{{{
+BufferedImage thumbnail = new BufferedImage(WIDTH, HEIGHT, BufferedImage.TYPE_INT_RGB);
+		
+Graphics2D g = thumbnail.createGraphics();
+g.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BILINEAR);
+g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+g.drawImage(originalImage, 0, 0, WIDTH, HEIGHT, null);
+g.dispose();
+}}}
+
+=== Graphics.drawImage using bicubic interpolation ===
+{{{
+BufferedImage thumbnail = new BufferedImage(WIDTH, HEIGHT, BufferedImage.TYPE_INT_RGB);
+		
+Graphics2D g = thumbnail.createGraphics();
+g.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BICUBIC);
+g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
+g.drawImage(originalImage, 0, 0, WIDTH, HEIGHT, null);
+g.dispose();
+}}}
+
+=== Image.getScaledInstance using `Image.SCALE_DEFAULT` ===
+{{{
+BufferedImage thumbnail = new BufferedImage(WIDTH, HEIGHT, BufferedImage.TYPE_INT_RGB);
+		
+Graphics2D g = thumbnail.createGraphics();
+g.drawImage(originalImage.getScaledInstance(WIDTH, HEIGHT, Image.SCALE_DEFAULT), 0, 0, WIDTH, HEIGHT, null);
+g.dispose();
+}}}
+
+=== Image.getScaledInstance using `Image.SCALE_SMOOTH` ===
+{{{
+BufferedImage thumbnail = new BufferedImage(WIDTH, HEIGHT, BufferedImage.TYPE_INT_RGB);
+		
+Graphics2D g = thumbnail.createGraphics();
+g.drawImage(originalImage.getScaledInstance(WIDTH, HEIGHT, Image.SCALE_SMOOTH), 0, 0, WIDTH, HEIGHT, null);
+g.dispose();
+}}}
+
+=== Thumbnailator ===
+{{{
+BufferedImage thumbnail = Thumbnails.of(originalImage)
+        .size(WIDTH, HEIGHT)
+        .asBufferedImage();
+}}}
