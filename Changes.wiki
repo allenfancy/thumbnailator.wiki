@@ -1,6 +1,13 @@
 #summary Changes between releases
 #labels Featured
 
+== Thumbnailator 0.2.5 (October 27, 2010) ==
+
+ * Changed the `Thumbnails` class to create thumbnails with the same image type as the original image.
+  * This change was made to address an issue where color distortions occurred in the resulting thumbnail when the original image was a JPEG. This occurred due to the original behavior to create a thumbnail image with an alpha channel. The default JPEG encoder implementation which ships with the JRE appears to cause color distortions for images which contain an alpha channel.
+ * Changed the `FileThumbnailTask.read()` method to throw a `FileNotFoundException` when the `File` specified to obtain the original image does not exist.
+ * Added and improved documentation.
+
 == Thumbnailator 0.2.4 (October 10, 2010) ==
 
  * Fixed issues with the `ProgressiveBilinearResizer` class.
