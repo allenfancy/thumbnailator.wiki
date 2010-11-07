@@ -1,6 +1,18 @@
 #summary Changes between releases
 #labels Featured
 
+== Thumbnailator 0.2.6 (November 6, 2010) ==
+
+ * Fixed an issue where saving a thumbnail with transparency to a BMP image causing an exception.
+ * Changed `ThumbnailTask.write` from returning `boolean` to `void`, and added the `UnsupportedFormatException` class used to indicate that a format is not supported for the specified operation.
+  * The `StreamThumbnailTask` and `FileThumbnailTask` classes have had their `write` methods modified to throw the `UnsupportedFormatException` and not return a `boolean` on return.
+ * Added `Thumbnailator.createThumbnail(InputStream, OutputStream, String, int, int)` which can be used to specify the format to use for the output data.
+ * Changed the `asBufferedImage` method to throw an `IllegalArgumentException` when multiple images are specified in the `Builder.of` method. This makes the behavior more consistent with the `toFile` method.		
+ * Removed the restriction that `Thumbnails.Builder.asBufferedImage` must have `BufferedImage`s as the source.
+ * `ThumbnailMaker` classes will now throw an `IllegalStateException` when the size, aspect ratio or scaling factor is specified more than once.
+  * The `FixedSizeThumbnailMaker` and `ScaledThumbnailMaker` classes have been modified due to this change.
+ * Added null argument checks for the `Thumbnails.of` methods.
+
 == Thumbnailator 0.2.5 (October 27, 2010) ==
 
  * Changed the `Thumbnails` class to create thumbnails with the same image type as the original image.
