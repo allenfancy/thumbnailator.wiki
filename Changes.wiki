@@ -1,6 +1,13 @@
 #summary Changes between releases
 #labels Featured
 
+
+== Thumbnailator 0.2.7 (December 4, 2010) ==
+
+ * Added methods to the `Thumbnails` builder interface to accept `Collection`s.
+ * Fixed the behavior for adding a file extension to the name of the resulting thumbnail when the output format does not match the given extension.
+ * Updated the `ThumbnailParamterBuilder` class to better support the current specification of the `ThumbnailParameter` class.	
+
 == Thumbnailator 0.2.6 (November 6, 2010) ==
 
  * Fixed an issue where saving a thumbnail with transparency to a BMP image causing an exception.
