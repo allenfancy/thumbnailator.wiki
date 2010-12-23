@@ -3,11 +3,12 @@
 
 == Thumbnailator 0.2.8 (December 22, 2010) ==
 
- * Added an override for the `outputQuality` method which accepts a `double`.
- * Added null argument checks for in the configuration methods of the builder interface. 
-  * Checks were added to `scalingMode(ScalingMode)`, `resizer(Resizer)`, `alphaInterpolation(AlphaInterpolation)`, `dithering(Dithering)`, `antialiasing(Antialiasing)`, and `rendering(Rendering)`.
- * Added checks to see that a supported format is specified in the `outputFormat` method.  
- * Added checks to the `outputFormatType` method, to ensure that the type and format parameters will not be in a state which could cause problems when saving thumbnails.
+ * Minor changes were made to the `Thumbnails` builder interface.
+  * Added an override for the `outputQuality` method which accepts a `double`.
+  * Added null argument checks for in the configuration methods of the builder interface. 
+   * Checks were added to `scalingMode(ScalingMode)`, `resizer(Resizer)`, `alphaInterpolation(AlphaInterpolation)`, `dithering(Dithering)`, `antialiasing(Antialiasing)`, and `rendering(Rendering)`.
+  * Added checks to see that a supported format is specified in the `outputFormat` method.  
+  * Added checks to the `outputFormatType` method, to ensure that the type and format parameters will not be in a state which could cause problems when saving thumbnails.
 
 == Thumbnailator 0.2.7 (December 4, 2010) ==
 
