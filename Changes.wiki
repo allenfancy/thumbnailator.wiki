@@ -1,6 +1,11 @@
 #summary Changes between releases
 #labels Featured
 
+== Thumbnailator 0.2.9 (December 29, 2010) ==
+
+ * Added the `Transparency` image filter for changing the opacity of the resulting thumbnail.
+ * Fixed a bug where calling the `asBufferedImage` method causes a `NullPointerException` if the original images did not originate from a `BufferedImage`. 
+
 == Thumbnailator 0.2.8 (December 22, 2010) ==
 
  * Minor changes were made to the `Thumbnails` builder interface.
