@@ -1,5 +1,6 @@
 #summary Changes between releases
 #labels Featured
+#sidebar TableOfContents
 
 == Thumbnailator 0.2.9 (December 29, 2010) ==
 

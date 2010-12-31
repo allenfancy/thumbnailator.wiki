@@ -1,5 +1,6 @@
 #summary Example usage of Thumbnailator
 #labels Featured
+#sidebar TableOfContents
 
 = Examples =
 

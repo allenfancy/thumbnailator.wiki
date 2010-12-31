@@ -1,5 +1,6 @@
 #summary Comparison of using Thumbnailator and conventional image resizing techniques.
 #labels Featured
+#sidebar TableOfContents
 
 = Comparisons =
 
