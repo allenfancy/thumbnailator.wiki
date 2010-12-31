@@ -16,18 +16,15 @@ When choosing a JAR, using the `Thumbnailator-<version_number>-src.jar` is recom
 In order to use Thumbnailator in a Java Project in Eclipse, one must include the JAR file in the build path, following these directions.
 
 1. _Right click_ on the Java project icon, select _Build Path_ > _Add External Archives..._
-
  
-[http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step1.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step1.png]
+ [http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step1.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step1.png]
 
   
 2. Find and choose `Thumbnailator-<version_number>.jar`
 
-
-[http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step2.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step2.png]
+ [http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step2.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step2.png]
 
  
 3.  Done!
 
-
-[http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step3.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step3.png]
+ [http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step3.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step3.png]
