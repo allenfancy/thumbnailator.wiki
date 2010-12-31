@@ -1,8 +1,8 @@
-  * [Features Features of Thumbnailator]
-  * [Comparison Quality and performance comparisons]
-  * [Examples Examples]  
-  * How to use Thumbnailor in your IDE
-    * [UsingThumbnailatorInEclipse Using Thumbnailator in Eclipse]
-    * [UsingThumbnailatorInNetbeans Using Thumbnailator in Netbeans]
-  * [Changes Changelog]
+ * [Features Features]
+ * [Comparison Quality and performance comparisons]
+ * [Examples Example usage of Thumbnailator]  
+ * Using Thumbnailor in your IDE
+  * [UsingThumbnailatorInEclipse Using Thumbnailator in Eclipse]
+  * [UsingThumbnailatorInNetBeans Using Thumbnailator in NetBeans]
+ * [Changes Changelog]
     
