@@ -1,5 +1,6 @@
 #summary How to use Thumbnailator in NetBeans.
 #labels Phase-Deploy
+#sidebar TableOfContents
 
 = How to use Thumbnailator in !NetBeans =
 
