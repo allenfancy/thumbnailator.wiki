@@ -1,13 +1,16 @@
-* What is Thumbnailator?
+What is Thumbnailator?
+
  * [Features Features]
  * [Comparison Quality and performance]
 
-* Getting Started 
+Getting Started 
+
  * Using Thumbnailor in your IDE
   * [UsingThumbnailatorInEclipse Eclipse]
   * [UsingThumbnailatorInNetBeans NetBeans]
  * [Examples Example usage]  
 
-* Project Information
+Project Information
+
  * [Changes Changelog]
     
