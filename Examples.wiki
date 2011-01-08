@@ -11,11 +11,10 @@ BufferedImage originalImage = ImageIO.read(new File("original.png"));
 
 BufferedImage thumbnail = Thumbnails.of(originalImage)
         .size(200, 200)
-        .scalingMode(ScalingMode.BILINEAR)
         .asBufferedImage();
 }}}
 
-The above code takes an image in `originalImage` and creates a 200 pixel by 200 pixel thumbnail using bilinear interpolation, and stores the result in `thumbnail`.
+The above code takes an image in `originalImage` and creates a 200 pixel by 200 pixel thumbnail using and stores the result in `thumbnail`.
 
 
 == Scaling an image by a given factor ==
