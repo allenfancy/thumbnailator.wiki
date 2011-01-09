@@ -72,3 +72,18 @@ Thumbnails.of(new File("original.jpg"))
 In this example, the image from `original.jpg` is resized, then rotated to clockwise by 90 degrees, 
 then a watermark is placed at the bottom right-hand corner which is half transparent,
 then is saved to `image-with-watermark.jpg` with 80% compression quality settings.
+
+== Create a thumbnail and write to an `OutputStream` ==
+
+{{{
+OutputStream os = ...;
+		
+Thumbnails.of("large-picture.jpg")
+		.size(200, 200)
+		.outputFormat("png")
+		.toOutputStream(os);
+}}}
+
+In this example, an image from the file `large-picture.jpg` is resized to a maximum dimension
+of 200 x 200 (maintaining the aspect ratio of the original image) and writes the that to the
+specified `OutputStream` as a PNG image. 
