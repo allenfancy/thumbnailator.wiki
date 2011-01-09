@@ -79,9 +79,9 @@ then is saved to `image-with-watermark.jpg` with 80% compression quality setting
 OutputStream os = ...;
 		
 Thumbnails.of("large-picture.jpg")
-		.size(200, 200)
-		.outputFormat("png")
-		.toOutputStream(os);
+        .size(200, 200)
+        .outputFormat("png")
+        .toOutputStream(os);
 }}}
 
 In this example, an image from the file `large-picture.jpg` is resized to a maximum dimension
