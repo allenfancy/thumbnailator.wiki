@@ -4,7 +4,7 @@
 
 == Thumbnailator 0.3.0 (January 9, 2010) ==
 
-This release introduces significant new functionality and changes to the API. _Please note that upgrading to the Thumbnailator 0.3.0 may require changing to existing code. (In most use cases, changes will be limited to updating `import` statements.)_ 
+This release introduces significant new functionality and changes to the API. _Please note that upgrading to the Thumbnailator 0.3.0 may require changing to existing code. (In most use cases, changes will be limited to updating `import` statements and adding exception handling. See below for details.)_ 
 
  * Enhanced support for inputs and outputs 
   * Removed the restriction that the output type must be the same as the input type -- for example, Thumbnailator 0.2.x required that a thumbnail created from an image file be saved to a file.
@@ -25,6 +25,7 @@ The following are backward incompatibles changes:
   * Moved the `BufferedImages` and `ThumbnailatorUtils` classes to the `net.coobird.thumbnailator.util` package.
  * Removed deprecated methods and classes.
   * Methods and classes which were marked as deprecated in Thumbnailator 0.2.x have been removed.
+ * All output methods of the fluent interface (including `asBufferedImages` and `asBufferedImage`) now throw `IOException`
 
   
 == Thumbnailator 0.2.9 (December 29, 2010) ==
