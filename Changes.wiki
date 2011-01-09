@@ -2,10 +2,36 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.3.0 (January 9, 2010) ==
+
+This release introduces significant new functionality and changes to the API. _Please note that upgrading to the Thumbnailator 0.3.0 may require changing to existing code. (In most use cases, changes will be limited to updating `import` statements.)_ 
+
+ * Enhanced support for inputs and outputs 
+  * Removed the restriction that the output type must be the same as the input type -- for example, Thumbnailator 0.2.x required that a thumbnail created from an image file be saved to a file.
+  * It is now possible to retrieve thumbnails as an `Iterable`
+   * This feature allows retrieval of thumbnails as they finish processing, rather than waiting until all thumbnails are processed.
+   * This can potentially avoid `OutOfMemoryError`s, as Thumbnailator only needs to hold a reference to one thumbnail at a time.   
+ * Added input sources and output destinations. 
+  * Added support for retrieving images from `URL`s and `InputStream`s.
+  * Added support for storing thumbnails to `OutputStream`s.
+ * Added APIs to generate file names. 
+  * Newly created `net.coobird.thumbnailator.name` package contains classes to generate file names for thumbnails being saved to files.
+  
+The following are backward incompatibles changes:
+
+ * Reorganized packages.
+  * Moved `Coordinate`, `Position` and `Positions` classes to the `net.coobird.thumbnailator.geometry` package.
+  * Moved the `Rename` class to the `net.coobird.thumbnailator.name` package.
+  * Moved the `BufferedImages` and `ThumbnailatorUtils` classes to the `net.coobird.thumbnailator.util` package.
+ * Removed deprecated methods and classes.
+  * Methods and classes which were marked as deprecated in Thumbnailator 0.2.x have been removed.
+
+  
 == Thumbnailator 0.2.9 (December 29, 2010) ==
 
  * Added the `Transparency` image filter for changing the opacity of the resulting thumbnail.
  * Fixed a bug where calling the `asBufferedImage` method causes a `NullPointerException` if the original images did not originate from a `BufferedImage`. 
+
 
 == Thumbnailator 0.2.8 (December 22, 2010) ==
 
@@ -16,11 +42,13 @@
   * Added checks to see that a supported format is specified in the `outputFormat` method.  
   * Added checks to the `outputFormatType` method, to ensure that the type and format parameters will not be in a state which could cause problems when saving thumbnails.
 
+
 == Thumbnailator 0.2.7 (December 4, 2010) ==
 
  * Added methods to the `Thumbnails` builder interface to accept `Collection`s.
  * Fixed the behavior for adding a file extension to the name of the resulting thumbnail when the output format does not match the given extension.
  * Updated the `ThumbnailParamterBuilder` class to better support the current specification of the `ThumbnailParameter` class.	
+
 
 == Thumbnailator 0.2.6 (November 6, 2010) ==
 
@@ -34,12 +62,14 @@
   * The `FixedSizeThumbnailMaker` and `ScaledThumbnailMaker` classes have been modified due to this change.
  * Added null argument checks for the `Thumbnails.of` methods.
 
+
 == Thumbnailator 0.2.5 (October 27, 2010) ==
 
  * Changed the `Thumbnails` class to create thumbnails with the same image type as the original image.
   * This change was made to address an issue where color distortions occurred in the resulting thumbnail when the original image was a JPEG. This occurred due to the original behavior to create a thumbnail image with an alpha channel. The default JPEG encoder implementation which ships with the JRE appears to cause color distortions for images which contain an alpha channel.
  * Changed the `FileThumbnailTask.read()` method to throw a `FileNotFoundException` when the `File` specified to obtain the original image does not exist.
  * Added and improved documentation.
+
 
 == Thumbnailator 0.2.4 (October 10, 2010) ==
 
