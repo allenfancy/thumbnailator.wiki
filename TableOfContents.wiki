@@ -7,5 +7,6 @@
    * [UsingThumbnailatorInNetBeans NetBeans]
   * [Examples Example usage]
  * Project Information
+  * [Requirements]
   * [Changes Changelog]
     
