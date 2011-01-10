@@ -4,11 +4,11 @@
 
 == Requirements ==
 
-* Java 5 or higher.
+ * Java 5 or higher.
 
 == Tested Environments ==
 
-The following environments have been
+_Thumbnailator_ has been tested in the following environments: 
 
 || *Operating System* || *JDK Version* ||
 || Windows XP || Sun Java 5 ||
