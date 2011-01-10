@@ -1,0 +1,23 @@
+#summary Requirements to use Thumbnailator
+#labels Featured
+#sidebar TableOfContents
+
+== Requirements ==
+
+* Java 5 or higher.
+
+== Tested Environments ==
+
+The following environments have been
+
+|| *Operating System* || *JDK Version* ||
+|| Windows XP || Sun Java 5 ||
+|| Windows XP || Sun Java 6 ||
+|| Linux (Ubuntu 10.4) || Sun Java 5 ||
+|| Linux (Ubuntu 10.4) || Sun Java 6 ||
+|| Linux (Ubuntu 10.4) || OpenJDK 6 ||
+
+_Note: The test suite is designed for the Java 5 API Specification. 
+Running the current test suite under Java 6 will result in several test cases failing.
+However, the failure is due to differences in the ImageIO implementations between the different versions of
+Java, and has not been observed to adversely affect the correctness of Thumbnailator itself._   
