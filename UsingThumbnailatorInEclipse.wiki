@@ -10,7 +10,8 @@ Using Thumbnailator in Eclipse is simple.
 
 First, download the JAR file from the [http://code.google.com/p/thumbnailator/downloads/list Downloads] page.
 
-When choosing a JAR, using the `Thumbnailator-<version_number>-src.jar` is recommended, as the JAR contains the sources, so Eclipse will be able to retrieve the Javadocs from the source files included in the JAR itself.
+When choosing a JAR, using the `Thumbnailator-<version_number>-all.jar` is recommended, as the JAR contains the sources, which will allow
+Eclipse to display the Javadoc documentation as part of auto-complete.
 
 == Add the JAR to the Build Path ==
 
@@ -21,7 +22,7 @@ In order to use Thumbnailator in a Java Project in Eclipse, one must include the
  [http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step1.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step1.png]
 
   
-2. Find and choose `Thumbnailator-<version_number>.jar`
+2. Find and choose `Thumbnailator-<version_number>-all.jar`
 
  [http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/step2.png http://wiki.thumbnailator.googlecode.com/hg/img/using/eclipse/thumbnail-step2.png]
 
