@@ -12,10 +12,10 @@ Thumbnails.of(new File("original.jpg"))
         .toFile(new File("thumbnail.jpg"));
 }}}
 
-In this example, the image from `original.jpg` is resized, then is saved to `thumbnail.jpg`.
+In this example, the image from `original.jpg` is resized, and then saved to `thumbnail.jpg`.
 
-Alternatively, *Thumbnailator* will accept filenames as a `String`, so using `File` objects as
-arguments is not required:
+Alternatively, _Thumbnailator_ will accept file names as a `String`. Using `File` objects to 
+specify image files is not required:
 
 {{{
 Thumbnails.of("original.jpg")
@@ -23,7 +23,7 @@ Thumbnails.of("original.jpg")
         .toFile("thumbnail.jpg");
 }}}
 
-This form can be useful when writing quick prototype code, or when *Thumbnailator* is being
+This form can be useful when writing quick prototype code, or when _Thumbnailator_ is being
 used from scripting languages.
 
 
