@@ -2,7 +2,14 @@
 #labels Featured
 #sidebar TableOfContents
 
-== Thumbnailator 0.3.1 (February 18, 2010) ==
+== Thumbnailator 0.3.2 (March 21, 2011) ==
+
+ * Added the `forceSize` method to the `Thumbnails` builder interface to force the size of the thumbnail to the specified dimensions.
+ (equivalent to using the `size` method along with the `keepAspectRatio(false)` method.)
+ * Added the `Canvas` image filter class which can be used to crop or add a border to the resulting thumbnail.
+
+
+== Thumbnailator 0.3.1 (February 18, 2011) ==
 
  * It is now possible to use an `Iterable` to specify the original images through one of the `from` methods:
   * `fromFilenames(Iterable<String>)`
@@ -13,7 +20,7 @@
  * Previous `from` methods which accept `Collection`s have been deprecated.
 
 
-== Thumbnailator 0.3.0 (January 9, 2010) ==
+== Thumbnailator 0.3.0 (January 9, 2011) ==
 
 This release introduces significant new functionality and changes to the API. _Please note that upgrading to the Thumbnailator 0.3.0 may require changing to existing code. (In most use cases, changes will be limited to updating `import` statements and adding exception handling. See below for details.)_ 
 
