@@ -4,8 +4,7 @@
 
 == Thumbnailator 0.3.2 (March 21, 2011) ==
 
- * Added the `forceSize` method to the `Thumbnails` builder interface to force the size of the thumbnail to the specified dimensions.
- (equivalent to using the `size` method along with the `keepAspectRatio(false)` method.)
+ * Added the `forceSize` method to the `Thumbnails` builder interface to force the size of the thumbnail to the specified dimensions. (equivalent to using the `size` method along with the `keepAspectRatio(false)` method.)
  * Added the `Canvas` image filter class which can be used to crop or add a border to the resulting thumbnail.
 
 
