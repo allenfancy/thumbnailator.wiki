@@ -19,20 +19,20 @@ The following are comparison of images created using conventional image resizing
 </tr>
 
 <tr align="center">
-<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImage.jpg</td>
-<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBilinear.jpg</td>
-<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBicubic.jpg</td>
-<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceDefault.jpg</td>
-<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceSmooth.jpg</td>
-<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-thumbnailator.jpg</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImage.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImageBilinear.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImageBicubic.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-getScaledInstanceDefault.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-getScaledInstanceSmooth.png</td>
+<td>http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-thumbnailator.png</td>
 </tr>
 <tr align="center">
 <td>0 ms</td>
 <td>0 ms</td>
-<td>15 ms</td>
-<td>192 ms</td>
-<td>370 ms</td>
-<td>84 ms</td>
+<td>5 ms</td>
+<td>422 ms</td>
+<td>771 ms</td>
+<td>94 ms</td>
 </tr>
 
 <tr align="center">
@@ -53,7 +53,7 @@ The following are comparison of images created using conventional image resizing
 </tr>
 </table>
 
-  * The thumbnail of the photograph in the first row was created from a 1920 pixel by 1440 pixel JPEG image.
+  * The thumbnail of the photograph in the first row was created from a 2112 pixel by 2816 pixel JPEG image.
 
   * The thumbnail of the image of the gradient in the second row was created from a 3000 pixel by 3000 pixel PNG image.
 
