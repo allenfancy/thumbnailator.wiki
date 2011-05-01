@@ -8,13 +8,13 @@ The following are comparison of images created using conventional image resizing
 
 == Image Quality and Rendering Speed ==
 
-<table>
-<tr align="center" valign="top">
+<table border="solid black">
+<tr align="center" valign="top" border="solid black 1px" >
 <td>*Graphics.drawImage*</td>
-<td>*Graphics.drawImage*<br />using<br />bilinear interpolation</td>
-<td>*Graphics.drawImage*<br />using<br />bicubic interpolation</td>
-<td>*Image.getScaledInstance*<br />using<br />`Image.SCALE_DEFAULT`</td>
-<td>*Image.getScaledInstance*<br />using<br />`Image.SCALE_SMOOTH`</td>
+<td>*Graphics.drawImage*<br />using bilinear interpolation</td>
+<td>*Graphics.drawImage*<br />using bicubic interpolation</td>
+<td>*Image.getScaledInstance*<br />using `Image.SCALE_DEFAULT`</td>
+<td>*Image.getScaledInstance*<br />using `Image.SCALE_SMOOTH`</td>
 <td>*Thumbnailator*</td>
 </tr>
 
