@@ -8,8 +8,8 @@ The following are comparison of images created using conventional image resizing
 
 == Image Quality and Rendering Speed ==
 
-<table border="solid black">
-<tr align="center" valign="top" border="solid black 1px" >
+<table>
+<tr align="center" valign="top">
 <td>*Graphics.drawImage*</td>
 <td>*Graphics.drawImage*<br />using bilinear interpolation</td>
 <td>*Graphics.drawImage*<br />using bicubic interpolation</td>
