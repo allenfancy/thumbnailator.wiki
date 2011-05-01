@@ -11,10 +11,10 @@ The following are comparison of images created using conventional image resizing
 <table>
 <tr align="center" valign="top">
 <td>*Graphics.drawImage*</td>
-<td>*Graphics.drawImage*<br />using bilinear interpolation</td>
-<td>*Graphics.drawImage*<br />using bicubic interpolation</td>
-<td>*Image.getScaledInstance*<br />using `Image.SCALE_DEFAULT`</td>
-<td>*Image.getScaledInstance*<br />using `Image.SCALE_SMOOTH`</td>
+<td>*Graphics.drawImage*<br />using<br />bilinear interpolation</td>
+<td>*Graphics.drawImage*<br />using<br />bicubic interpolation</td>
+<td>*Image.getScaledInstance*<br />using<br />`Image.SCALE_DEFAULT`</td>
+<td>*Image.getScaledInstance*<br />using<br />`Image.SCALE_SMOOTH`</td>
 <td>*Thumbnailator*</td>
 </tr>
 
