@@ -17,11 +17,11 @@ Thumbnails.of("/path/to/image")
 
 The following methods were added to the `Thumbnails` fluent interface:
 
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(Region) `sourceRegion(Region)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(Position, Size) `sourceRegion(Position, Size)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Region) `sourceRegion(Region)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20net.coobird.thumbnailator.geometry.Size) `sourceRegion(Position, Size)`]
  * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(int,%20int,%20int,%20int) `sourceRegion(int, int, int, int)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(Position,%20int,%20int) `sourceRegion(Position, int, int)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(Rectangle) `sourceRegion(Rectangle)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20int,%20int) `sourceRegion(Position, int, int)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(java.awt.Rectangle) `sourceRegion(Rectangle)`]
 
 In order to implement the source region selection feature, new interfaces and classes were added to the `net.coobird.thumbnailator.geometry` package, and 
 some retrofitting were done to classes such as `ThumbnailParameter` and the `ImageSource` subclasses.
