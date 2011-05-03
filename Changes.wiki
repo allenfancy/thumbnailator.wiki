@@ -15,6 +15,8 @@ Thumbnails.of("/path/to/image")
     .toFile("/path/to/thumbnail")
 }}}
 
+http://wiki.thumbnailator.googlecode.com/hg/img/features/sourceregion.png
+
 The following methods were added to the `Thumbnails` fluent interface:
 
  * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Region) `sourceRegion(Region)`]
