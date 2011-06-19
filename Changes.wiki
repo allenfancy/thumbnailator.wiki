@@ -2,6 +2,30 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.3.5 (June 18, 2011) ==
+
+A feature has been added to create a thumbnail by only specifying either the width or height, as requested in [http://code.google.com/p/thumbnailator/issues/detail?id=12 Issue 12].
+
+The feature will use the specified width or height (via the `width` and `height` methods) as the constraint, and create a thumbnail which preserved the aspect ratio of the original image. 
+
+For example, resizing a 400x300 image with the width constraint specified to 200, the thumbnail will be 200x150.
+
+The code to perform the resize will be as follows:
+  
+{{{
+Thumbnails.of("/path/to/image-400x300")
+    .width(200)
+    .toFile("/path/to/thumbnail-200x150")
+}}}
+
+http://wiki.thumbnailator.googlecode.com/hg/img/features/width-or-height.png
+
+The following methods were added to the `Thumbnails` fluent interface:
+
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.5#width%28int%29 `width(int)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.5#height%28int%29 `height(int)`]
+
+
 == Thumbnailator 0.3.4 (May 3, 2011) ==
 
 It is now possible to specify the source region from which a thumbnail is produced, as requested in [http://code.google.com/p/thumbnailator/issues/detail?id=6 Issue 6]. 
@@ -19,11 +43,11 @@ http://wiki.thumbnailator.googlecode.com/hg/img/features/sourceregion.png
 
 The following methods were added to the `Thumbnails` fluent interface:
 
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Region) `sourceRegion(Region)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20net.coobird.thumbnailator.geometry.Size) `sourceRegion(Position, Size)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(int,%20int,%20int,%20int) `sourceRegion(int, int, int, int)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20int,%20int) `sourceRegion(Position, int, int)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(java.awt.Rectangle) `sourceRegion(Rectangle)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(net.coobird.thumbnailator.geometry.Region) `sourceRegion(Region)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20net.coobird.thumbnailator.geometry.Size) `sourceRegion(Position, Size)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(int,%20int,%20int,%20int) `sourceRegion(int, int, int, int)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20int,%20int) `sourceRegion(Position, int, int)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(java.awt.Rectangle) `sourceRegion(Rectangle)`]
 
 In order to implement the source region selection feature, new interfaces and classes were added to the `net.coobird.thumbnailator.geometry` package, and 
 some retrofitting were done to classes such as `ThumbnailParameter` and the `ImageSource` subclasses.
