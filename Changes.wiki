@@ -2,6 +2,10 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.3.6 (July 9, 2011) ==
+
+ * Fixed an issue which was causing thumbnails to be incorrectly written to the destination file if it already exists. (See [http://code.google.com/p/thumbnailator/issues/detail?id=14 Issue 14] for details.)
+
 == Thumbnailator 0.3.5 (June 18, 2011) ==
 
 A feature has been added to create a thumbnail by only specifying either the width or height, as requested in [http://code.google.com/p/thumbnailator/issues/detail?id=12 Issue 12].
