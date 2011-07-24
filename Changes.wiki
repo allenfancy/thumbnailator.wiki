@@ -2,6 +2,23 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.3.7 (July 24, 2011) ==
+
+Added the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.5#allowOverwrite%28boolean%29 `allowOverwrite(boolean)`] 
+to specify the behavior of whether or not to overwrite existing files when creating thumbnails.
+
+The `allowOverwrite(boolean)` method will affect the behavior of the following methods:
+
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFile(java.io.File) `toFile(File)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFile(java.lang.String) `toFile(String)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(java.util.Iterable) `toFiles(Iterable<File>)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(net.coobird.thumbnailator.name.Rename) `toFiles(Rename)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(java.util.Iterable) `asFiles(Iterable<File>)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(net.coobird.thumbnailator.name.Rename) `asFiles(Rename)`]
+
+Some changes have been made to the behavior of the methods listed above with respect to handling files which have not been written due to the destination file existing at
+the time the thumbnails were being produced.
+
 == Thumbnailator 0.3.6 (July 9, 2011) ==
 
  * Fixed an issue which was causing thumbnails to be incorrectly written to the destination file if it already exists. (See [http://code.google.com/p/thumbnailator/issues/detail?id=14 Issue 14] for details.)
