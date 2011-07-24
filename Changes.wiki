@@ -11,9 +11,9 @@ The `allowOverwrite(boolean)` method will affect the behavior of the following m
 
  * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFile(java.io.File) `toFile(File)`]
  * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFile(java.lang.String) `toFile(String)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(java.util.Iterable) `toFiles(Iterable<File>)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(java.lang.Iterable) `toFiles(Iterable<File>)`]
  * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(net.coobird.thumbnailator.name.Rename) `toFiles(Rename)`]
- * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(java.util.Iterable) `asFiles(Iterable<File>)`]
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(java.lang.Iterable) `asFiles(Iterable<File>)`]
  * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(net.coobird.thumbnailator.name.Rename) `asFiles(Rename)`]
 
 Some changes have been made to the behavior of the methods listed above with respect to handling files which have not been written due to the destination file existing at
