@@ -4,7 +4,7 @@
 
 == Thumbnailator 0.3.7 (July 24, 2011) ==
 
-Added the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.5#allowOverwrite%28boolean%29 `allowOverwrite(boolean)`] 
+Added the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#allowOverwrite%28boolean%29 `allowOverwrite(boolean)`] 
 to specify the behavior of whether or not to overwrite existing files when creating thumbnails.
 
 The `allowOverwrite(boolean)` method will affect the behavior of the following methods:
