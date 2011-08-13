@@ -2,6 +2,10 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.3.9 (August 13, 2011) ==
+
+  * Fixed an issue where the file extensions assigned to thumbnails would violate the principle of least surprise. (See [http://code.google.com/p/thumbnailator/issues/detail?id=18 Issue 18] for details.)
+
 == Thumbnailator 0.3.8 (July 30, 2011) ==
 
   * Fixed an issue where the file that the thumbnail was written to remains open, preventing certain programs from accessing the file. (See [http://code.google.com/p/thumbnailator/issues/detail?id=17 Issue 17] for details.)
