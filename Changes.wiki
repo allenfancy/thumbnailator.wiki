@@ -2,6 +2,11 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.3.10 (September 4, 2011) ==
+
+Added the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.10#scale%28double,double%29 `scale(double,double)`] 
+method to create thumbnails by specifying the scaling factors for the width and height independently. This feature implements the feature request in [http://code.google.com/p/thumbnailator/issues/detail?id=19 Issue 19]. 
+
 == Thumbnailator 0.3.9 (August 13, 2011) ==
 
   * Fixed an issue where the file extensions assigned to thumbnails would violate the principle of least surprise. (See [http://code.google.com/p/thumbnailator/issues/detail?id=18 Issue 18] for details.)
