@@ -2,6 +2,53 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.0 (February 11, 2012) ==
+
+This release introduces significant new functionality and changes to the API. _Please note that upgrading to the Thumbnailator 0.4.0 may require changing to existing code._ 
+
+* Introduction of the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/resizers/ResizerFactory.html?r=0.4.0 `ResizerFactory`] interface which allows finer control over the resizing of images.
+ * Enables the use of alternate resizing algorithms.
+ * Enables differing resizing strategies depending on the dimensions of the source and destination images. 
+ * Internal resizing routines have been reworked to use `ResizerFactory`'s.
+
+* The `ResizerFactory` class in the 0.3.x series has been essentially renamed to the `DefaultResizerFactory` class. 
+
+* The following deprecated methods have been removed:
+ * `fromFilenames(Collection<String>)`
+ * `fromFiles(Collection<File>)`
+ * `fromURLs(Collection<URL>)`
+ * `fromInputStreams(Collection<InputStream>)`
+ * `fromImages(Collection<BufferedImage>)`
+
+Although the `from...(Collection)` method have been removed, the `from...(Iterable)` methods should be functionally equivalent for most scenarios.
+For example, using a `List` as the argument of the `from...` methods will work the same as before.
+
+The below code will work under Thumbnailator 0.3.x and 0.4.x without any modifications: 
+
+{{{
+List<String> filenames = new ArrayList<String>();
+filenames.add("path/to/image1.jpg");
+filenames.add("path/to/image2.jpg");
+
+Thumbnails.of(filenames)
+    .size(200, 200)
+    .toFiles(Rename.PREFIX_DOT_THUMBNAIL);
+}}}
+
+* The `Rename` class now accepts an additional `ThumbnailParameter` as its argument, which enables finer control over determining a name for the resulting thumbnail image file by providing more context about the image resizing operation.
+
+* Added the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.4.0#crop%28net.coobird.thumbnailator.geometry.Position%29 `crop(Position)`]
+method to crop the thumbnail after it has been resized while keeping the aspect ratio. This method has been added to address [http://code.google.com/p/thumbnailator/issues/detail?id=24 Issue 24].
+
+For example, resizing the image from 240x200 to 100x100 using the `crop` method would result in the following:
+
+http://wiki.thumbnailator.googlecode.com/hg/img/features/crop.png
+
+* Fixed two bugs in the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/filters/Canvas.html?r=0.4.0 `Canvas`] class.
+ * The background color of images with transparency was being filled black when it should have been left transparent.
+ * The width and height of the Canvas could potentially be altered when the `Canvas.apply` method is called multiple times.
+
+
 == Thumbnailator 0.3.10 (September 4, 2011) ==
 
 Added the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.10#scale%28double,%20double%29 `scale(double, double)`] 
