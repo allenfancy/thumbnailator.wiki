@@ -4,7 +4,7 @@
 
 == Thumbnailator 0.4.0 (February 11, 2012) ==
 
-This release introduces significant new functionality and changes to the API. _Please note that upgrading to the Thumbnailator 0.4.0 may require changing to existing code._ 
+This release introduces new functionality and minor changes to the API. _Please note that upgrading to the Thumbnailator 0.4.0 may require changing to existing code._ 
 
  * Introduction of the [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/resizers/ResizerFactory.html?r=0.4.0 `ResizerFactory`] interface which allows finer control over the resizing of images.
   * Enables the use of alternate resizing algorithms.
