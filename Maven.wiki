@@ -1,8 +1,8 @@
-#summary Changes between releases
+#summary Using Thumbnailator with Maven
 #labels Featured
 #sidebar TableOfContents
 
-= Thumbnailator via Maven =
+= Using Thumbnailator with Maven =
 
 By popular demand, Thumbnailator is now available through the Maven Central Repository!
 
