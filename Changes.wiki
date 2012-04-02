@@ -2,6 +2,65 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.1 (April 1, 2012) ==
+
+This release changes the behavior of deciding the size of the thumbnail.
+Under certain circumstances, 
+
+=== Background ===
+
+Up to Thumbnailator 0.4.0, the code used to determine the size of the thumbnail was rounding down (in other words, truncating) the dimensions.
+For example, if the new dimension was calculated to be `15.4` or `15.6`, the resulting dimension would both be `15`.
+
+Also, there were instances where the dimension(s) of the thumbnail could become 0, leading to an `IllegalArgumentException` being thrown
+when attempting to make a thumbnail.
+
+=== Changes ===
+
+From Thumbnailator 0.4.1, the code has been revised to round to the closest integer by using the `Math.round` method.
+This means that if the new dimension was calculated to be `15.4` the resulting dimension would both be `15`, while a new dimension of `15.6` would result in the dimension being `16`.
+
+Also, the minimum size of a thumbnail's dimension has been specified to be one. Therefore, under conditions which could lead to the thumbnail
+having a dimension of zero, the dimension will be promoted to `1`, therefore, the aspect ratio of a thumbnail may not be necesarily maintained.
+
+=== Summary ===
+
+The following summarizes the changes in thumbnail size between previous versions of Thumbnailator and the current version when using the builder interface`*` :
+
+* From a original image with dimensions 100 x 106:*
+
+|| *version*    || *size after `.size(10, 10)`* || *size after `.scale(0.1)`* || 
+|| before 0.4.1 || 10 x 10                      || 10 x 10                    ||
+|| 0.4.1        || 10 x 11                      || 10 x 11                    ||
+
+* From a original image with dimensions 100 x 104:*
+
+|| *version*    || *size after `.size(10, 10)`* || *size after `.scale(0.1)`* || 
+|| before 0.4.1 || 10 x 10                      || 10 x 10                    ||
+|| 0.4.1        || 10 x 10                      || 10 x 10                    ||
+
+* From a original image with dimensions 100 x 6:*
+
+|| *version*    || *size after `.size(10, 10)`* || *size after `.scale(0.1)`* || 
+|| before 0.4.1 || `IllegalArgumentException`   || `IllegalArgumentException` ||
+|| 0.4.1        || 10 x 1                       || 10 x 1                     ||
+
+`*` The builder interface refers to the use of the `Thumbnails` class as the entry point when making thumbnails, such as in the code below:
+
+{{{
+Thumbnails.of("path/to/image")
+    .size(10, 10)
+    .toFile("path/to/thumbnail");
+}}}
+
+=== More information ===
+
+The specification of the following classes have been changed in order to implement the changes of calculating the size of the thumbnails:
+
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/makers/FixedSizeThumbnailMaker.html?r=0.4.1 `FixedSizeThumbnailMaker`] class
+ * [http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/resizers/ResizerFactory.html?r=0.4.1 `ScaledThumbnailMaker`] class
+
+
 == Thumbnailator 0.4.0 (February 11, 2012) ==
 
 This release introduces new functionality and minor changes to the API. _Please note that upgrading to the Thumbnailator 0.4.0 may require changing to existing code._ 
