@@ -1,6 +1,7 @@
  * What is Thumbnailator?
   * [Features Features]
   * [Comparison Quality and performance]
+  * [Maven]
  * Getting Started
   * Using Thumbnailor in your IDE
    * [UsingThumbnailatorInEclipse Eclipse]

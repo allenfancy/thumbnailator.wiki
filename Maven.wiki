@@ -1,0 +1,17 @@
+#summary Changes between releases
+#labels Featured
+#sidebar TableOfContents
+
+= Thumbnailator via Maven =
+
+By popular demand, Thumbnailator is now available through the Maven Central Repository!
+
+Simply add the following to the `dependencies` section of the `pom.xml`:
+
+{{{
+  	<dependency>
+  		<groupId>net.coobird</groupId>
+  		<artifactId>thumbnailator</artifactId>
+  		<version>0.4.1</version>
+  	</dependency>
+}}}
