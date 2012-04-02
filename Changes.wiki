@@ -2,7 +2,7 @@
 #labels Featured
 #sidebar TableOfContents
 
-== Thumbnailator 0.4.1 (April 1, 2012) ==
+== Thumbnailator 0.4.1 (April 2, 2012) ==
 
 This release changes the behavior of deciding the size of the thumbnail.
 Under certain circumstances, 
