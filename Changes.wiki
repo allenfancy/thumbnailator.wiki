@@ -2,6 +2,12 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.2 (May 6, 2012) ==
+
+This release fixes an issue where the thumbnails are given incorrect file names when using the `Rename.SUFFIX_DOT_THUMBNAIL` or `Rename.SUFFIX_HYPHEN_THUMBNAIL` rename option,
+if the original file name contains multiple "." characters. 
+(See [http://code.google.com/p/thumbnailator/issues/detail?id=36 Issue 36] for details.)
+
 == Thumbnailator 0.4.1 (April 2, 2012) ==
 
 This release changes the behavior of deciding the size of the thumbnail.
