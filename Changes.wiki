@@ -2,6 +2,24 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.3 (January 2, 2013) ==
+
+=== Added Exif Orientation support ===
+
+This release adds support for using the Exif metadata to properly orient thumbnails. (Issue 13, Issue 27)
+
+Now, the default behavior is to use the Exif metadata to determine the correct orientation of
+the thumbnail.
+
+However, this behavior can be overridden by disabling the usage of theExif metadata by calling the
+[http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.4.3#useExifOrientation%28boolean%29 `useExifOrientation`] method with
+`false` as the argument.
+
+=== Other fixes ===
+
+In addition, the message included in the `IOException` thrown when an error occurs while processing has been changed to better indicate what had occurred. (Issue 27)
+
+
 == Thumbnailator 0.4.2 (May 6, 2012) ==
 
 This release fixes an issue where the thumbnails are given incorrect file names when using the `Rename.SUFFIX_DOT_THUMBNAIL` or `Rename.SUFFIX_HYPHEN_THUMBNAIL` rename option,
