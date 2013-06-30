@@ -2,11 +2,17 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.5 (June 30, 2013) ==
+
+This release addresses an issue where the Exif orientation metadata was not being used in the `Thumbnailator.createThumbnail` methods. (Issue 43)
+
+
 == Thumbnailator 0.4.4 (May 23, 2013) ==
 
 This release fixes a bug which causes `OutOfMemoryError`s when running Thumbnailator on the latest versions of Java 6 and 7 -- Java 6 Update 45 and Java 7 Update 21. (Issue 42) 
 
 Many thanks goes out to Vladimir Shomin, Will Tran <will.tran@xtremelabs.com> and others for providing valuable information in tackling this problem.
+
 
 == Thumbnailator 0.4.3 (January 2, 2013) ==
 
