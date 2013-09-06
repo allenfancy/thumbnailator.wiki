@@ -2,6 +2,29 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.6 (September 6, 2013) ==
+
+=== Bug fixes ===
+
+This release addresses the following issues:
+
+ * Issue 54 - Fixed problems where `ant` could not be used to build Thumbnailator.
+  * Originally, `build.xml` depended on files created by Eclipse, but the dependency has been removed
+  * Some unit test cases would only pass on Java 5, but conditional checks has been added so that it will pass on Java 5 and up. (This has been verified for Java 5, 6 and 7.)
+
+ * Issue 55 - Fixed a bug that caused the watermark to disappear in certain circumstances when using crop.
+
+ * Issue 56 - Fixed a bug which caused the watermark to be incorrectly positioned when the EXIF orientation metadata was used to re-orient the image.
+
+=== Changes to the `LICENSE` file ===
+
+A change has been made to the location of the `LICENSE` file.
+
+Originally, the `LICENSE` file was located in the `resources` directory, but it has been moved to the root.
+
+In addition, the `LICENSE` file has been added to the `META-INF` directory of the JAR files being distributes via the downloads and via the Maven Central repository.
+    
+
 == Thumbnailator 0.4.5 (June 30, 2013) ==
 
 This release addresses an issue where the Exif orientation metadata was not being used in the `Thumbnailator.createThumbnail` methods. (Issue 43)
