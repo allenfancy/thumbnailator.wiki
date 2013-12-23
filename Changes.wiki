@@ -2,6 +2,14 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.7 (December 23, 2013) ==
+
+This release added an user-requested feature (Issue 51) to change the output directory of the thumbnails when using the `toFiles(Rename)` or `asFiles(Rename)` method.
+
+The following methods have been added:
+  * [http://thumbnailator.googlecode.com/hg-history/0.4.7/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#toFiles(java.io.File,%20net.coobird.thumbnailator.name.Rename) `toFiles(File, Rename)`]
+  * [http://thumbnailator.googlecode.com/hg-history/0.4.7/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#asFiles(java.io.File,%20net.coobird.thumbnailator.name.Rename) `asFiles(File, Rename)`]
+
 == Thumbnailator 0.4.6 (September 6, 2013) ==
 
 === Bug fixes ===
