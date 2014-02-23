@@ -4,6 +4,8 @@
 
 = Examples =
 
+<wiki:toc max_depth="2" />
+
 == Create a thumbnail from an image file ==
 
 {{{
