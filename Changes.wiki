@@ -10,6 +10,8 @@ In addition, the build tooling for Thumbnailator has been changed from Ant to Ma
 
 Other minor changes include updating an out-of-date comment about implementation in the `Thumbnailator` class ([https://code.google.com/p/thumbnailator/issues/detail?id=68 Issue 68]) and added line number information to the Thumbnailator JAR file to assist in debugging. ([https://code.google.com/p/thumbnailator/issues/detail?id=71 Issue 71])
 
+Thumbnailator 0.4.8 is available via Maven, and [http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.8|jar JAR files can be downloaded] from [http://search.maven.org/ The Central Repository].
+
 === `OutOfMemoryError` Workaround ===
 
 Issues around `OutOfMemoryError`s have been recognized from the early stages of development of Thumbnailator. ([https://code.google.com/p/thumbnailator/issues/detail?id=1 Issue 1])
