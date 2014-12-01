@@ -2,6 +2,35 @@
 #labels Featured
 #sidebar TableOfContents
 
+== Thumbnailator 0.4.8 (December 1, 2014) ==
+
+This release is a very minor update which includes a workaround to attempt to reduce the likeliness of `OutOfMemoryError`s from occurring. (Refer to the "`OutOfMemoryError` Workaround" section for details.)
+
+In addition, the build tooling for Thumbnailator has been changed from Ant to Maven. ([https://code.google.com/p/thumbnailator/issues/detail?id=68 Issue 68]) This has necessitated major re-arrangement of source files to conform with the Maven project layout.
+
+Other minor changes include updating an out-of-date comment about implementation in the `Thumbnailator` class ([https://code.google.com/p/thumbnailator/issues/detail?id=68 Issue 68]) and added line number information to the Thumbnailator JAR file to assist in debugging. ([https://code.google.com/p/thumbnailator/issues/detail?id=71 Issue 71])
+
+=== `OutOfMemoryError` Workaround ===
+
+Issues around `OutOfMemoryError`s have been recognized from the early stages of development of Thumbnailator. ([https://code.google.com/p/thumbnailator/issues/detail?id=1 Issue 1])
+
+However, to fundamentally address the issue requires some dramatic design changes to the core parts of Thumbnailator which would take some time and would affect many internal parts of the library. Such changes would take time before being implemented, a temporary workaround has been added to Thumbnailator 0.4.8 to reduce the likeliness of `OutOfMemoryError`s. ([https://code.google.com/p/thumbnailator/issues/detail?id=69 Issue 69])
+
+*The workaround is not enabled by default, as it can negatively affect the quality of the final image, and has not been extensively tested, and will not necessarily avoid `OutOfMemoryError`s.*
+
+The workaround can be enabled by one of the following ways:
+
+ # Starting the JVM with an argument `-Dthumbnailator.conserveMemoryWorkaround=true`, or
+ # By setting a system property key `thumbnailator.conserveMemoryWorkaround` with the value `true`.
+
+With the workaround enabled, a smaller version of the source image will be used to reduce memory usage, under the following conditions:
+
+ * Both height and width have dimensions larger than 1800 pixels
+ * The expected memory size of the source image will take up more than 1/4 of the available JVM free memory
+
+*This workaround should not be considered a part of the Thumbnailator's public API.* This workaround will be removed when its no longer considered useful by the author, therefore, code invoking Thumbnailator should not depend upon this workaround being always present.
+
+
 == Thumbnailator 0.4.7 (December 23, 2013) ==
 
 This release added an user-requested feature (Issue 51) to change the output directory of the thumbnails when using the `toFiles(Rename)` or `asFiles(Rename)` method.
