@@ -6,14 +6,14 @@ However, if the actual JARs are needed, they can be found from the following lin
 
 ## JAR Downloads from Maven Central ##
 
-    * [Thumbnailator 0.4.8](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.8|jar)
-    * [Thumbnailator 0.4.7](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.7|jar)
-    * [Thumbnailator 0.4.6](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.6|jar)
-    * [Thumbnailator 0.4.5](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.5|jar)
-    * [Thumbnailator 0.4.4](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.4|jar)
-    * [Thumbnailator 0.4.3](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.3|jar)
-    * [Thumbnailator 0.4.2](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.2|jar)
-    * [Thumbnailator 0.4.1](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.1|jar)
+  * [Thumbnailator 0.4.8](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.8|jar)
+  * [Thumbnailator 0.4.7](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.7|jar)
+  * [Thumbnailator 0.4.6](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.6|jar)
+  * [Thumbnailator 0.4.5](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.5|jar)
+  * [Thumbnailator 0.4.4](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.4|jar)
+  * [Thumbnailator 0.4.3](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.3|jar)
+  * [Thumbnailator 0.4.2](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.2|jar)
+  * [Thumbnailator 0.4.1](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.1|jar)
 
 ## Previous downloads from Google Project Hosting ##
 

@@ -8,9 +8,10 @@ The image reading and writing functionality of Thumbnailator is dependent on the
 By default, Java 6 and beyond support reading and writing of JPEG, PNG, GIF, BMP and WBMP formats; Java 5 did not support writing GIF files.
 
 Sources:
-    * Java 5: http://docs.oracle.com/javase/1.5.0/docs/api/javax/imageio/package-summary.html#package_description
-    * Java 6: http://docs.oracle.com/javase/6/docs/api/javax/imageio/package-summary.html#package_description
-    * Java 7: http://docs.oracle.com/javase/7/docs/api/javax/imageio/package-summary.html#package_description
+
+  * Java 5: http://docs.oracle.com/javase/1.5.0/docs/api/javax/imageio/package-summary.html#package_description
+  * Java 6: http://docs.oracle.com/javase/6/docs/api/javax/imageio/package-summary.html#package_description
+  * Java 7: http://docs.oracle.com/javase/7/docs/api/javax/imageio/package-summary.html#package_description
 
 The Image I/O API has a plug-in mechanism to support additional image formats.
 

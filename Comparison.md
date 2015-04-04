@@ -5,50 +5,12 @@ The following are comparison of images created using conventional image resizing
 
 ## Image Quality and Rendering Speed ##
 
-<table>
-<tr align="center" valign="top">
-<td>**Graphics.drawImage**</td>
-<td>**Graphics.drawImage**<br />using bilinear interpolation</td>
-<td>**Graphics.drawImage**<br />using bicubic interpolation</td>
-<td>**Image.getScaledInstance**<br />using `Image.SCALE_DEFAULT`</td>
-<td>**Image.getScaledInstance**<br />using `Image.SCALE_SMOOTH`</td>
-<td>**Thumbnailator**</td>
-</tr>
-
-<tr align="center">
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImage.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImageBilinear.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImageBicubic.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-getScaledInstanceDefault.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-getScaledInstanceSmooth.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-thumbnailator.png" /></td>
-</tr>
-<tr align="center">
-<td>0 ms</td>
-<td>0 ms</td>
-<td>5 ms</td>
-<td>422 ms</td>
-<td>771 ms</td>
-<td>94 ms</td>
-</tr>
-
-<tr align="center">
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImage.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBilinear.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBicubic.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceDefault.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceSmooth.png" /></td>
-<td><img src="http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-thumbnailator.png" /></td>
-</tr>
-<tr align="center">
-<td>0 ms</td>
-<td>5 ms</td>
-<td>5 ms</td>
-<td>677 ms</td>
-<td>1161 ms</td>
-<td>235 ms</td>
-</tr>
-</table>
+| **Graphics.drawImage** | **Graphics.drawImage**<br />using bilinear interpolation | **Graphics.drawImage**<br />using bicubic interpolation | `Image.getScaledInstance` using `Image.SCALE_DEFAULT` | **Image.getScaledInstance**<br />using `Image.SCALE_SMOOTH` | Thumbnailator |
+|---|---|---|---|---|---|
+| ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImage.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImageBilinear.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-drawImageBicubic.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-getScaledInstanceDefault.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-getScaledInstanceSmooth.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-picture-thumbnailator.png) |
+| 0 ms | 0 ms | 5 ms | 422 ms | 771 ms | 94 ms |
+| ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImage.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBilinear.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-drawImageBicubic.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceDefault.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-getScaledInstanceSmooth.png) | ![](http://wiki.thumbnailator.googlecode.com/hg/img/comparison/compare-thumbnailator.png) |
+| 0 ms | 5 ms | 5 ms | 677 ms | 1161 ms | 235 ms |
 
   * The thumbnail of the photograph in the first row was created from a 2112 pixel by 2816 pixel JPEG image.
   * The thumbnail of the image of the gradient in the second row was created from a 3000 pixel by 3000 pixel PNG image.

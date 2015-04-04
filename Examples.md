@@ -58,7 +58,7 @@ of 200 x 200 (maintaining the aspect ratio of the original image) and writes the
 specified `OutputStream` as a PNG image. 
 
 
-## Creating fixed-size thumbnails == 
+## Creating fixed-size thumbnails ##
 
 ```
 BufferedImage originalImage = ImageIO.read(new File("original.png"));

@@ -122,21 +122,21 @@ having a dimension of zero, the dimension will be promoted to `1`, therefore, th
 
 The following summarizes the changes in thumbnail size between previous versions of Thumbnailator and the current version when using the builder interface`*` :
 
-** From a original image with dimensions 100 x 106:**
+**From a original image with dimensions 100 x 106:**
 
 | **version**    | **size after `.size(10, 10)`** | **size after `.scale(0.1)`** | 
 |:---------------|:-------------------------------|:-----------------------------| 
 | before 0.4.1 | 10 x 10                      | 10 x 10                    |
 | 0.4.1        | 10 x 11                      | 10 x 11                    |
 
-** From a original image with dimensions 100 x 104:**
+**From a original image with dimensions 100 x 104:**
 
 | **version**    | **size after `.size(10, 10)`** | **size after `.scale(0.1)`** | 
 |:---------------|:-------------------------------|:-----------------------------| 
 | before 0.4.1 | 10 x 10                      | 10 x 10                    |
 | 0.4.1        | 10 x 10                      | 10 x 10                    |
 
-** From a original image with dimensions 100 x 6:**
+**From a original image with dimensions 100 x 6:**
 
 | **version**    | **size after `.size(10, 10)`** | **size after `.scale(0.1)`** | 
 |:---------------|:-------------------------------|:-----------------------------| 
@@ -212,11 +212,11 @@ method to create thumbnails by specifying the scaling factors for the width and 
 
 ## Thumbnailator 0.3.9 (August 13, 2011) ##
 
-    * Fixed an issue where the file extensions assigned to thumbnails would violate the principle of least surprise. (See [Issue 18](http://code.google.com/p/thumbnailator/issues/detail?id=18) for details.)
+  * Fixed an issue where the file extensions assigned to thumbnails would violate the principle of least surprise. (See [Issue 18](http://code.google.com/p/thumbnailator/issues/detail?id=18) for details.)
 
 ## Thumbnailator 0.3.8 (July 30, 2011) ##
 
-    * Fixed an issue where the file that the thumbnail was written to remains open, preventing certain programs from accessing the file. (See [Issue 17](http://code.google.com/p/thumbnailator/issues/detail?id=17) for details.)
+  * Fixed an issue where the file that the thumbnail was written to remains open, preventing certain programs from accessing the file. (See [Issue 17](http://code.google.com/p/thumbnailator/issues/detail?id=17) for details.)
 
 ## Thumbnailator 0.3.7 (July 24, 2011) ##
 
