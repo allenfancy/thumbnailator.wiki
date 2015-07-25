@@ -3,17 +3,17 @@
 
 This release is a very minor update which includes a workaround to attempt to reduce the likeliness of `OutOfMemoryError`s from occurring. (Refer to the "`OutOfMemoryError` Workaround" section for details.)
 
-In addition, the build tooling for Thumbnailator has been changed from Ant to Maven. ([Issue 68](https://code.google.com/p/thumbnailator/issues/detail?id=68)) This has necessitated major re-arrangement of source files to conform with the Maven project layout.
+In addition, the build tooling for Thumbnailator has been changed from Ant to Maven. ([Issue 68](https://github.com/coobird/thumbnailator/issues/68)) This has necessitated major re-arrangement of source files to conform with the Maven project layout.
 
-Other minor changes include updating an out-of-date comment about implementation in the `Thumbnailator` class ([Issue 68](https://code.google.com/p/thumbnailator/issues/detail?id=68)) and added line number information to the Thumbnailator JAR file to assist in debugging. ([Issue 71](https://code.google.com/p/thumbnailator/issues/detail?id=71))
+Other minor changes include updating an out-of-date comment about implementation in the `Thumbnailator` class ([Issue 68](https://github.com/coobird/thumbnailator/issues/68)) and added line number information to the Thumbnailator JAR file to assist in debugging. ([Issue 71](https://github.com/coobird/thumbnailator/issues/71))
 
 Thumbnailator 0.4.8 is available via Maven, and [JAR files can be downloaded](http://search.maven.org/#artifactdetails|net.coobird|thumbnailator|0.4.8|jar) from [The Central Repository](http://search.maven.org/).
 
 ### `OutOfMemoryError` Workaround ###
 
-Issues around `OutOfMemoryError`s have been recognized from the early stages of development of Thumbnailator. ([Issue 1](https://code.google.com/p/thumbnailator/issues/detail?id=1))
+Issues around `OutOfMemoryError`s have been recognized from the early stages of development of Thumbnailator. ([Issue 1](https://github.com/coobird/thumbnailator/issues/1))
 
-However, to fundamentally address the issue requires some dramatic design changes to the core parts of Thumbnailator which would take some time and would affect many internal parts of the library. Such changes would take time before being implemented, a temporary workaround has been added to Thumbnailator 0.4.8 to reduce the likeliness of `OutOfMemoryError`s. ([Issue 69](https://code.google.com/p/thumbnailator/issues/detail?id=69))
+However, to fundamentally address the issue requires some dramatic design changes to the core parts of Thumbnailator which would take some time and would affect many internal parts of the library. Such changes would take time before being implemented, a temporary workaround has been added to Thumbnailator 0.4.8 to reduce the likeliness of `OutOfMemoryError`s. ([Issue 69](https://github.com/coobird/thumbnailator/issues/69))
 
 **The workaround is not enabled by default, as it can negatively affect the quality of the final image, and has not been extensively tested, and will not necessarily avoid `OutOfMemoryError`s.**
 
@@ -96,7 +96,7 @@ In addition, the message included in the `IOException` thrown when an error occu
 
 This release fixes an issue where the thumbnails are given incorrect file names when using the `Rename.SUFFIX_DOT_THUMBNAIL` or `Rename.SUFFIX_HYPHEN_THUMBNAIL` rename option,
 if the original file name contains multiple "." characters. 
-(See [Issue 36](http://code.google.com/p/thumbnailator/issues/detail?id=36) for details.)
+(See [Issue 36](https://github.com/coobird/thumbnailator/issues/36) for details.)
 
 ## Thumbnailator 0.4.1 (April 2, 2012) ##
 
@@ -194,7 +194,7 @@ Thumbnails.of(filenames)
 
   * The `Rename` class now accepts an additional `ThumbnailParameter` as its argument, which enables finer control over determining a name for the resulting thumbnail image file by providing more context about the image resizing operation.
 
-  * Added the [`crop(Position)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.4.0#crop%28net.coobird.thumbnailator.geometry.Position%29) method to crop the thumbnail after it has been resized while keeping the aspect ratio. This method has been added to address [Issue 24](http://code.google.com/p/thumbnailator/issues/detail?id=24).
+  * Added the [`crop(Position)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.4.0#crop%28net.coobird.thumbnailator.geometry.Position%29) method to crop the thumbnail after it has been resized while keeping the aspect ratio. This method has been added to address [Issue 24](https://github.com/coobird/thumbnailator/issues/24).
 
 For example, resizing the image from 240x200 to 100x100 using the `crop` method would result in the following:
 
@@ -208,15 +208,15 @@ For example, resizing the image from 240x200 to 100x100 using the `crop` method 
 ## Thumbnailator 0.3.10 (September 4, 2011) ##
 
 Added the [`scale(double, double)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.10#scale%28double,%20double%29) 
-method to create thumbnails by specifying the scaling factors for the width and height independently. This feature implements the feature request in [Issue 19](http://code.google.com/p/thumbnailator/issues/detail?id=19). 
+method to create thumbnails by specifying the scaling factors for the width and height independently. This feature implements the feature request in [Issue 19](https://github.com/coobird/thumbnailator/issues/19). 
 
 ## Thumbnailator 0.3.9 (August 13, 2011) ##
 
-  * Fixed an issue where the file extensions assigned to thumbnails would violate the principle of least surprise. (See [Issue 18](http://code.google.com/p/thumbnailator/issues/detail?id=18) for details.)
+  * Fixed an issue where the file extensions assigned to thumbnails would violate the principle of least surprise. (See [Issue 18](https://github.com/coobird/thumbnailator/issues/18) for details.)
 
 ## Thumbnailator 0.3.8 (July 30, 2011) ##
 
-  * Fixed an issue where the file that the thumbnail was written to remains open, preventing certain programs from accessing the file. (See [Issue 17](http://code.google.com/p/thumbnailator/issues/detail?id=17) for details.)
+  * Fixed an issue where the file that the thumbnail was written to remains open, preventing certain programs from accessing the file. (See [Issue 17](https://github.com/coobird/thumbnailator/issues/17) for details.)
 
 ## Thumbnailator 0.3.7 (July 24, 2011) ##
 
@@ -237,11 +237,11 @@ the time the thumbnails were being produced.
 
 ## Thumbnailator 0.3.6 (July 9, 2011) ##
 
-  * Fixed an issue which was causing thumbnails to be incorrectly written to the destination file if it already exists. (See [Issue 14](http://code.google.com/p/thumbnailator/issues/detail?id=14) for details.)
+  * Fixed an issue which was causing thumbnails to be incorrectly written to the destination file if it already exists. (See [Issue 14](https://github.com/coobird/thumbnailator/issues/14) for details.)
 
 ## Thumbnailator 0.3.5 (June 18, 2011) ##
 
-A feature has been added to create a thumbnail by only specifying either the width or height, as requested in [Issue 12](http://code.google.com/p/thumbnailator/issues/detail?id=12).
+A feature has been added to create a thumbnail by only specifying either the width or height, as requested in [Issue 12](https://github.com/coobird/thumbnailator/issues/12).
 
 The feature will use the specified width or height (via the `width` and `height` methods) as the constraint, and create a thumbnail which preserved the aspect ratio of the original image. 
 
@@ -265,7 +265,7 @@ The following methods were added to the `Thumbnails` fluent interface:
 
 ## Thumbnailator 0.3.4 (May 3, 2011) ##
 
-It is now possible to specify the source region from which a thumbnail is produced, as requested in [Issue 6](http://code.google.com/p/thumbnailator/issues/detail?id=6). 
+It is now possible to specify the source region from which a thumbnail is produced, as requested in [Issue 6](https://github.com/coobird/thumbnailator/issues/6). 
 
 For example, creating a 200x200 thumbnail from the center 400x400 region of the source image could be written like the following:
 
@@ -294,7 +294,7 @@ The additions to _Thumbnailator_ are backward compatible, and should not affect 
 
 ## Thumbnailator 0.3.3 (April 30, 2011) ##
 
-  * Fixed a bug which causes an `IllegalStateException` when creating a GIF thumbnail with the compression quality settings specified. (See [Issue 9](http://code.google.com/p/thumbnailator/issues/detail?id=9) for details.)
+  * Fixed a bug which causes an `IllegalStateException` when creating a GIF thumbnail with the compression quality settings specified. (See [Issue 9](https://github.com/coobird/thumbnailator/issues/9) for details.)
 
 
 ## Thumbnailator 0.3.2 (March 21, 2011) ##
