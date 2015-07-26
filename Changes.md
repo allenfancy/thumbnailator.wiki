@@ -198,7 +198,7 @@ Thumbnails.of(filenames)
 
 For example, resizing the image from 240x200 to 100x100 using the `crop` method would result in the following:
 
-![](http://wiki.thumbnailator.googlecode.com/hg/img/features/crop.png)
+![](https://raw.githubusercontent.com/wiki/coobird/thumbnailator/img/features/crop.png)
 
   * Fixed two bugs in the [`Canvas`](https://coobird.github.io/thumbnailator/javadoc/0.4.0/net/coobird/thumbnailator/filters/Canvas.html) class.
     * The background color of images with transparency was being filled black when it should have been left transparent.
@@ -255,7 +255,7 @@ Thumbnails.of("/path/to/image-400x300")
     .toFile("/path/to/thumbnail-200x150")
 ```
 
-![](http://wiki.thumbnailator.googlecode.com/hg/img/features/width-or-height.png)
+![](https://raw.githubusercontent.com/wiki/coobird/thumbnailator/img/features/width-or-height.png)
 
 The following methods were added to the `Thumbnails` fluent interface:
 
@@ -276,7 +276,7 @@ Thumbnails.of("/path/to/image")
     .toFile("/path/to/thumbnail")
 ```
 
-![](http://wiki.thumbnailator.googlecode.com/hg/img/features/sourceregion.png)
+![](https://raw.githubusercontent.com/wiki/coobird/thumbnailator/img/features/sourceregion.png)
 
 The following methods were added to the `Thumbnails` fluent interface:
 
