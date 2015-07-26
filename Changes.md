@@ -36,8 +36,8 @@ This release added an user-requested feature (Issue 51) to change the output dir
 
 The following methods have been added:
 
-  * [`toFiles(File, Rename)`](http://thumbnailator.googlecode.com/hg-history/0.4.7/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#toFiles(java.io.File,%20net.coobird.thumbnailator.name.Rename))
-  * [`asFiles(File, Rename)`](http://thumbnailator.googlecode.com/hg-history/0.4.7/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html#asFiles(java.io.File,%20net.coobird.thumbnailator.name.Rename))
+  * [`toFiles(File, Rename)`](https://coobird.github.io/thumbnailator/javadoc/0.4.7/net/coobird/thumbnailator/Thumbnails.Builder.html#toFiles(java.io.File,%20net.coobird.thumbnailator.name.Rename))
+  * [`asFiles(File, Rename)`](https://coobird.github.io/thumbnailator/javadoc/0.4.7/net/coobird/thumbnailator/Thumbnails.Builder.html#asFiles(java.io.File,%20net.coobird.thumbnailator.name.Rename))
 
 ## Thumbnailator 0.4.6 (September 6, 2013) ##
 
@@ -84,7 +84,7 @@ Now, the default behavior is to use the Exif metadata to determine the correct o
 the thumbnail.
 
 However, this behavior can be overridden by disabling the usage of theExif metadata by calling the
-[`useExifOrientation`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.4.3#useExifOrientation%28boolean%29) method with
+[`useExifOrientation`](https://coobird.github.io/thumbnailator/javadoc/0.4.3/net/coobird/thumbnailator/Thumbnails.Builder.html#useExifOrientation%28boolean%29) method with
 `false` as the argument.
 
 ### Other fixes ###
@@ -155,15 +155,15 @@ Thumbnails.of("path/to/image")
 
 The specification of the following classes have been changed in order to implement the changes of calculating the size of the thumbnails:
 
-  * [`FixedSizeThumbnailMaker`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/makers/FixedSizeThumbnailMaker.html?r=0.4.1) class
-  * [`ScaledThumbnailMaker`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/resizers/ResizerFactory.html?r=0.4.1) class
+  * [`FixedSizeThumbnailMaker`](https://coobird.github.io/thumbnailator/javadoc/0.4.1/net/coobird/thumbnailator/makers/FixedSizeThumbnailMaker.html) class
+  * [`ScaledThumbnailMaker`](https://coobird.github.io/thumbnailator/javadoc/0.4.1/net/coobird/thumbnailator/resizers/ResizerFactory.html) class
 
 
 ## Thumbnailator 0.4.0 (February 11, 2012) ##
 
 This release introduces new functionality and minor changes to the API. _Please note that upgrading to the Thumbnailator 0.4.0 may require changing to existing code._ 
 
-  * Introduction of the [`ResizerFactory`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/resizers/ResizerFactory.html?r=0.4.0) interface which allows finer control over the resizing of images.
+  * Introduction of the [`ResizerFactory`](https://coobird.github.io/thumbnailator/javadoc/0.4.0/net/coobird/thumbnailator/resizers/ResizerFactory.html) interface which allows finer control over the resizing of images.
     * Enables the use of alternate resizing algorithms.
     * Enables differing resizing strategies depending on the dimensions of the source and destination images. 
     * Internal resizing routines have been reworked to use `ResizerFactory`'s.
@@ -194,20 +194,20 @@ Thumbnails.of(filenames)
 
   * The `Rename` class now accepts an additional `ThumbnailParameter` as its argument, which enables finer control over determining a name for the resulting thumbnail image file by providing more context about the image resizing operation.
 
-  * Added the [`crop(Position)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.4.0#crop%28net.coobird.thumbnailator.geometry.Position%29) method to crop the thumbnail after it has been resized while keeping the aspect ratio. This method has been added to address [Issue 24](https://github.com/coobird/thumbnailator/issues/24).
+  * Added the [`crop(Position)`](https://coobird.github.io/thumbnailator/javadoc/0.4.0/net/coobird/thumbnailator/Thumbnails.Builder.html#crop%28net.coobird.thumbnailator.geometry.Position%29) method to crop the thumbnail after it has been resized while keeping the aspect ratio. This method has been added to address [Issue 24](https://github.com/coobird/thumbnailator/issues/24).
 
 For example, resizing the image from 240x200 to 100x100 using the `crop` method would result in the following:
 
 ![](http://wiki.thumbnailator.googlecode.com/hg/img/features/crop.png)
 
-  * Fixed two bugs in the [`Canvas`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/filters/Canvas.html?r=0.4.0) class.
+  * Fixed two bugs in the [`Canvas`](https://coobird.github.io/thumbnailator/javadoc/0.4.0/net/coobird/thumbnailator/filters/Canvas.html) class.
     * The background color of images with transparency was being filled black when it should have been left transparent.
     * The width and height of the Canvas could potentially be altered when the `Canvas.apply` method is called multiple times.
 
 
 ## Thumbnailator 0.3.10 (September 4, 2011) ##
 
-Added the [`scale(double, double)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.10#scale%28double,%20double%29) 
+Added the [`scale(double, double)`](https://coobird.github.io/thumbnailator/javadoc/0.3.10/net/coobird/thumbnailator/Thumbnails.Builder.html#scale%28double,%20double%29) 
 method to create thumbnails by specifying the scaling factors for the width and height independently. This feature implements the feature request in [Issue 19](https://github.com/coobird/thumbnailator/issues/19). 
 
 ## Thumbnailator 0.3.9 (August 13, 2011) ##
@@ -220,17 +220,17 @@ method to create thumbnails by specifying the scaling factors for the width and 
 
 ## Thumbnailator 0.3.7 (July 24, 2011) ##
 
-Added the [`allowOverwrite(boolean)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#allowOverwrite%28boolean%29) 
+Added the [`allowOverwrite(boolean)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#allowOverwrite%28boolean%29) 
 to specify the behavior of whether or not to overwrite existing files when creating thumbnails.
 
 The `allowOverwrite(boolean)` method will affect the behavior of the following methods:
 
-  * [`toFile(File)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFile(java.io.File))
-  * [`toFile(String)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFile(java.lang.String))
-  * [`toFiles(Iterable<File>)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(java.lang.Iterable))
-  * [`toFiles(Rename)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#toFiles(net.coobird.thumbnailator.name.Rename))
-  * [`asFiles(Iterable<File>)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(java.lang.Iterable))
-  * [`asFiles(Rename)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.7#asFiles(net.coobird.thumbnailator.name.Rename))
+  * [`toFile(File)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#toFile(java.io.File))
+  * [`toFile(String)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#toFile(java.lang.String))
+  * [`toFiles(Iterable<File>)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#toFiles(java.lang.Iterable))
+  * [`toFiles(Rename)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#toFiles(net.coobird.thumbnailator.name.Rename))
+  * [`asFiles(Iterable<File>)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#asFiles(java.lang.Iterable))
+  * [`asFiles(Rename)`](https://coobird.github.io/thumbnailator/javadoc/0.3.7/net/coobird/thumbnailator/Thumbnails.Builder.html#asFiles(net.coobird.thumbnailator.name.Rename))
 
 Some changes have been made to the behavior of the methods listed above with respect to handling files which have not been written due to the destination file existing at
 the time the thumbnails were being produced.
@@ -259,8 +259,8 @@ Thumbnails.of("/path/to/image-400x300")
 
 The following methods were added to the `Thumbnails` fluent interface:
 
-  * [`width(int)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.5#width%28int%29)
-  * [`height(int)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.5#height%28int%29)
+  * [`width(int)`](https://coobird.github.io/thumbnailator/javadoc/0.3.5/net/coobird/thumbnailator/Thumbnails.Builder.html#width%28int%29)
+  * [`height(int)`](https://coobird.github.io/thumbnailator/javadoc/0.3.5/net/coobird/thumbnailator/Thumbnails.Builder.html#height%28int%29)
 
 
 ## Thumbnailator 0.3.4 (May 3, 2011) ##
@@ -280,11 +280,11 @@ Thumbnails.of("/path/to/image")
 
 The following methods were added to the `Thumbnails` fluent interface:
 
-  * [`sourceRegion(Region)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(net.coobird.thumbnailator.geometry.Region))
-  * [`sourceRegion(Position, Size)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20net.coobird.thumbnailator.geometry.Size))
-  * [`sourceRegion(int, int, int, int)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(int,%20int,%20int,%20int))
-  * [`sourceRegion(Position, int, int)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20int,%20int))
-  * [`sourceRegion(Rectangle)`](http://thumbnailator.googlecode.com/hg/javadoc/net/coobird/thumbnailator/Thumbnails.Builder.html?r=0.3.4#sourceRegion(java.awt.Rectangle))
+  * [`sourceRegion(Region)`](https://coobird.github.io/thumbnailator/javadoc/0.3.4/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Region))
+  * [`sourceRegion(Position, Size)`](https://coobird.github.io/thumbnailator/javadoc/0.3.4/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20net.coobird.thumbnailator.geometry.Size))
+  * [`sourceRegion(int, int, int, int)`](https://coobird.github.io/thumbnailator/javadoc/0.3.4/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(int,%20int,%20int,%20int))
+  * [`sourceRegion(Position, int, int)`](https://coobird.github.io/thumbnailator/javadoc/0.3.4/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(net.coobird.thumbnailator.geometry.Position,%20int,%20int))
+  * [`sourceRegion(Rectangle)`](https://coobird.github.io/thumbnailator/javadoc/0.3.4/net/coobird/thumbnailator/Thumbnails.Builder.html#sourceRegion(java.awt.Rectangle))
 
 In order to implement the source region selection feature, new interfaces and classes were added to the `net.coobird.thumbnailator.geometry` package, and 
 some retrofitting were done to classes such as `ThumbnailParameter` and the `ImageSource` subclasses.
