@@ -1,5 +1,4 @@
-
-= Comparisons =
+# Comparisons #
 
 The following are comparison of images created using conventional image resizing techniques, such as using the [Graphics.drawImage](http://download.oracle.com/javase/6/docs/api/java/awt/Graphics.html#drawImage(java.awt.Image,%20int,%20int,%20int,%20int,%20java.awt.image.ImageObserver)) method and [Image.getScaledInstance](http://download.oracle.com/javase/6/docs/api/java/awt/Image.html#getScaledInstance(int,%20int,%20int)) method, along with resizing using _Thumbnailator_.
 

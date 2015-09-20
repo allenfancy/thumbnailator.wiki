@@ -1,4 +1,3 @@
-
 ## Features ##
 
   * Create high-quality thumbnails from existing images.

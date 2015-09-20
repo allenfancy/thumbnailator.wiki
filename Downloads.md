@@ -1,6 +1,6 @@
-= Downloads =
+# Downloads #
 
-The preferred method of downloading Thumbnailator would be via the [Maven](Maven).
+The preferred method of downloading Thumbnailator would be via the [[Maven]].
 
 However, if the actual JARs are needed, they can be found from the following links.
 

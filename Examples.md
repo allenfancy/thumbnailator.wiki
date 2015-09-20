@@ -1,7 +1,4 @@
-
-= Examples =
-
-<wiki:toc max_depth="2" />
+# Examples #
 
 ## Create a thumbnail from an image file ##
 

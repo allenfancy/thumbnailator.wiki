@@ -1,5 +1,4 @@
-
-= Using Thumbnailator with Maven =
+# Using Thumbnailator with Maven #
 
 By popular demand, Thumbnailator is now available through the Maven Central Repository!
 

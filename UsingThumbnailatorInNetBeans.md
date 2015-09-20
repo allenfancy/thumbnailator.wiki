@@ -1,18 +1,17 @@
+# How to use Thumbnailator in NetBeans #
 
-= How to use Thumbnailator in !NetBeans =
-
-Using Thumbnailator in !NetBeans is simple.
+Using Thumbnailator in NetBeans is simple.
 
 ## Download the JAR ##
 
-First, download the JAR file from the [Downloads](http://code.google.com/p/thumbnailator/downloads/list) page.
+First, download the JAR file from the [[Downloads]] page.
 
 When choosing a JAR, using the `Thumbnailator-<version_number>-all.jar` is recommended, as the JAR contains the sources, which will allow
-!NetBeans to display the Javadoc documentation as part of auto-complete.
+NetBeans to display the Javadoc documentation as part of auto-complete.
 
 ## Add the JAR to the Build Path ##
 
-In order to use Thumbnailator in a Java Project in !NetBeans, one must include the JAR file as a library, following these directions.
+In order to use Thumbnailator in a Java Project in NetBeans, one must include the JAR file as a library, following these directions.
 
 1. _Right click_ on the Java project icon, select _Properties_ 
 

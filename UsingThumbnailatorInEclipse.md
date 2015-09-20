@@ -1,11 +1,10 @@
-
-= How to use Thumbnailator in Eclipse =
+# How to use Thumbnailator in Eclipse #
 
 Using Thumbnailator in Eclipse is simple.
 
 ## Download the JAR ##
 
-First, download the JAR file from the [Downloads](http://code.google.com/p/thumbnailator/downloads/list) page.
+First, download the JAR file from the [[Downloads]] page.
 
 When choosing a JAR, using the `Thumbnailator-<version_number>-all.jar` is recommended, as the JAR contains the sources, which will allow
 Eclipse to display the Javadoc documentation as part of auto-complete.

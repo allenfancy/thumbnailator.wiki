@@ -1,4 +1,3 @@
-
 ## Thumbnailator 0.4.8 (December 1, 2014) ##
 
 This release is a very minor update which includes a workaround to attempt to reduce the likeliness of `OutOfMemoryError`s from occurring. (Refer to the "`OutOfMemoryError` Workaround" section for details.)

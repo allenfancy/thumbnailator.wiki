@@ -1,5 +1,4 @@
-
-= Frequently Asked Questions =
+# Frequently Asked Questions #
 
 ## Which image formats are supported by Thumbnailator? ##
 
